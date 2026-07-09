@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书笔记文案助手"
+  short_description: "为婚礼跟拍生成更符合精准获客逻辑的小红书笔记文案"
+  default_prompt: "请基于我的作品、品类、地域和补充说明，帮我生成更符合精准获客的小红书婚礼跟拍笔记文案。"
